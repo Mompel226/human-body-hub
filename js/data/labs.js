@@ -99,7 +99,7 @@ window.LABS_REGISTER = {
       "url": "https://nlcsbiology.com/variation-lab/",
       "store": "variation-lab.v1",
       "stations": 10,
-      "questions": 90,
+      "questions": 104,
       "status": "live"
     },
     { "id": "cells-lab",
@@ -123,7 +123,7 @@ window.LABS_REGISTER = {
       "url": "https://nlcsbiology.com/membrane-lab/",
       "store": "membrane-lab.v1",
       "stations": 11,
-      "questions": 94,
+      "questions": 99,
       "status": "live"
     },
     { "id": "molecules-lab",
@@ -135,7 +135,7 @@ window.LABS_REGISTER = {
       "url": "https://nlcsbiology.com/molecules-lab/",
       "store": "molecules-lab.v1",
       "stations": 8,
-      "questions": 70,
+      "questions": 65,
       "status": "live"
     },
     { "id": "enzymes-lab",
@@ -147,7 +147,7 @@ window.LABS_REGISTER = {
       "url": "https://nlcsbiology.com/enzymes-lab/",
       "store": "enzymes-lab.v1",
       "stations": 7,
-      "questions": 48,
+      "questions": 52,
       "status": "live"
     },
     { "id": "gas-exchange-lab",
@@ -159,7 +159,7 @@ window.LABS_REGISTER = {
       "url": "https://nlcsbiology.com/gas-exchange-lab/",
       "store": "gas-exchange-lab.v1",
       "stations": 8,
-      "questions": 61,
+      "questions": 68,
       "status": "live"
     },
     { "id": "respiration-lab",
@@ -171,7 +171,7 @@ window.LABS_REGISTER = {
       "url": "https://nlcsbiology.com/respiration-lab/",
       "store": "respiration-lab.v1",
       "stations": 9,
-      "questions": 79,
+      "questions": 85,
       "status": "live"
     }
   ],
