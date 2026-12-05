@@ -55,8 +55,9 @@ window.TOPICS = [
 
   { id:'excretion',    no:13, year:'Y10', side:'r', sys:'excretion',    anchor:'o-urinary',
     title:'Excretion in humans',    lab:'Excretion Lab',
-    blurb:'Kidneys, the nephron, urea, and how dialysis stands in for a failed kidney.',
-    status:'planned', url:null },
+    blurb:'What is excreted and where, the liver and urea, the urinary system on a real 3D body, inside a kidney, the nephron at work, urine, and dialysis.',
+    detail:'8 stations · 46 questions',
+    status:'live', url:'https://nlcsbiology.com/excretion-lab/' },
 
   { id:'coordination', no:14, year:'Y10', side:'r', sys:'coordination', anchor:'o-brain',
     title:'Coordination and response', lab:'Coordination Lab',

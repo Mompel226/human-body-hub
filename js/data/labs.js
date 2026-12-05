@@ -173,6 +173,18 @@ window.LABS_REGISTER = {
       "stations": 9,
       "questions": 85,
       "status": "live"
+    },
+    { "id": "excretion-lab",
+      "name": "Excretion Lab",
+      "short": "Excretion",
+      "topicNo": 13,
+      "topic": "Excretion in humans",
+      "shelf": "human-body",
+      "url": "https://nlcsbiology.com/excretion-lab/",
+      "store": "excretion-lab.v1",
+      "stations": 8,
+      "questions": 46,
+      "status": "live"
     }
   ],
   "shelves": [
