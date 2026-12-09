@@ -56,7 +56,7 @@ window.TOPICS = [
   { id:'excretion',    no:13, year:'Y10', side:'r', sys:'excretion',    anchor:'o-urinary',
     title:'Excretion in humans',    lab:'Excretion Lab',
     blurb:'What is excreted and where, the liver and urea, the urinary system on a real 3D body, inside a kidney, the nephron at work, urine, and dialysis.',
-    detail:'8 stations · 46 questions',
+    detail:'7 stations · 45 questions',
     status:'live', url:'https://nlcsbiology.com/excretion-lab/' },
 
   { id:'coordination', no:14, year:'Y10', side:'r', sys:'coordination', anchor:'o-brain',

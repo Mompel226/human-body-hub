@@ -182,8 +182,8 @@ window.LABS_REGISTER = {
       "shelf": "human-body",
       "url": "https://nlcsbiology.com/excretion-lab/",
       "store": "excretion-lab.v1",
-      "stations": 8,
-      "questions": 46,
+      "stations": 7,
+      "questions": 45,
       "status": "live"
     }
   ],
